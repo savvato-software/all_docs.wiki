@@ -1,12 +1,12 @@
-# Tribe App Developer Documentation
+# Developer Documentation
 See the Tribe App Documentation folder in the main Tribe App folder for current documentation, including design specifications, coding standards, etc.
 
-# Tribe App Data Structure
+# Data Structure
 * database
 
-# Tribe App Definitions
+# Definitions
 
-## Tribe App Terms
+## Terms
 The following pages define specific terms used for development and in the app itself.
 * actions
 * announcement
@@ -20,13 +20,27 @@ The following pages define specific terms used for development and in the app it
 * gift
 * grouped attributes
 * ID verified tribe
+* phrase
+* ping
+* requirements to be contacted
+* service recommendation
+* tribe
+* verifiable credential
 
-## Tribe App Behaviors
+## Concepts and Behaviors
 The following pages describe specific behaviors and user stories for the Tribe App software.
+* application flow
 * authorization security
 * [connect with people](./Connect-with-People)
 * [cosign](./Cosign)
 * entrepreneurship
 * [interacting with the network](./Interacting-with-the-Network)
+* membership
+* personals dating
+* ping flow
+* review
+* scanning
 * [search](./search)
+* security
 * [selecting a tribe](./Selecting-a-Tribe)
+* standardized work
