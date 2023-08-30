@@ -4,8 +4,6 @@ So a [tribe](./Tribe) is described by a phrase: an optional adverb, a verb, an o
 
 In the app, you would select one value from each list to form the attribute. If that combination had not been used before, or if you enter a new value for one of the lists, then that attribute would need to be [manually approved by us](./Review) before it became active on your profile.
 
-
-`
 <table>
   <tr>
     <th>Adverb</th>
@@ -56,7 +54,7 @@ In the app, you would select one value from each list to form the attribute. If 
     <td>Purple Rain</td>
   </tr>
   
-</table>`
+</table>
 
 Say you chose, 'competitively', 'eat', 'in', 'Chinese restaurants', and since it's from scratch, that had never been used, so it would have to go up for [review](./Review). A real person would review it, make sure it makes logical sense, and if so, it would become active on your profile. The next time someone chose those words, in that order, it would be allowed, and no review would be necessary.
 
