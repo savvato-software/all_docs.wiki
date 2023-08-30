@@ -20,7 +20,7 @@ See [ping](./ping.md).
 # association
 When an attribute becomes associated with you, you get an association with a tribe.
 
-If you assign an [attribute](./Definitions-and-Features#attribute) to yourself, this is the weakest form of association.
+If you assign an [attribute](#attribute) to yourself, this is the weakest form of association.
 
 When you attend an [event](./event.md), you get an association with the tribal activities that happened there. So you are technically part of that tribe, but weakly associated. Your association becomes stronger if you attend a lot of events where a certain tribal activity happens.
 
