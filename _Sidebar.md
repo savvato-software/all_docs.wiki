@@ -20,3 +20,5 @@
 * MySQL
 
 # Wiki Guide
+* [How to Use](./How-to-Use-This-Wiki)
+* [How to Contribute](./How-to-Contribute-to-This-Wiki)
