@@ -1,8 +1,8 @@
 # Database
 
-User table... a user is associated with a tribe.. tribe has id, verb, concept columns. There is a signatures table.. it has id, userId, topicId, 
+User table... a user is associated with a [tribe](./Tribe). tribe has id, verb, [concept](./Concept) columns. There is a signatures table. It has id, userId, topicId, 
 
-There is your user, and it is associated with a document that is your tribe.. Then you have signatures of that document, and your user is also associated with those signature files/hashes/rows/etc. The tribe doc would have to contain the ownerUserId, so as to be unique. The co-signer would sign it, create a signature, and store it.
+There is your user, and it is associated with a document that is your tribe.. Then you have signatures of that document, and your user is also associated with those signature files/hashes/rows/etc. The tribe doc would have to contain the ownerUserId, so as to be unique. The [co-signer](./Cosign) would sign it, create a signature, and store it.
 
 So if you are searching for something, you have to look through the signatures, and connect it back to a user that way.. so you're looking through all the signatures that exist, I suppose.... 
 
