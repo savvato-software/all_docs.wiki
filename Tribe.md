@@ -11,6 +11,6 @@ Tribes are how you interact with the rest of the network. They control what you 
 Tribes are how people contact you. You can set a fee to be invited to [announcements](./Announcement), so that people will have to pay to get your attention. The stronger your association with a tribe, the more, relatively speaking, you can command before being contacted.
 
 
-See [Gifts](./Gift)</br>
-See [Reviews](./Review)</br>
+See [Gifts](./Gift)</ br>
+See [Reviews](./Review)</ br>
 See [Selecting a tribe](./Selecting-A-Tribe)
