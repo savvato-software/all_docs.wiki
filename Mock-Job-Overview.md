@@ -22,7 +22,7 @@ OUR GOAL is to make it easier for you to get the real world job, by having alrea
 All programmers, of all skill levels, who wish to become better programmers, are welcome.
 
 # Tribe App Overview
-Instead of paying to use the service, you get paid for being part of the service. You get paid for forwarding requests to your connections. They of course can set a [[fee-to-be-contacted|fee to be contacted]]. So forwarding requests could become expensive, depending on what the target audience is demanding. The benefit is that you have a higher degree of confidence, these people are interested in what you're selling.
+Instead of paying to use the service, you get paid for being part of the service. You get paid for forwarding requests to your connections. They of course can set a [fee-to-be-contacted](./fee-to-be-contacted). So forwarding requests could become expensive, depending on what the target audience is demanding. The benefit is that you have a higher degree of confidence, these people are interested in what you're selling.
 
 ## The Problem
 Success in life comes from the people you meet, and the things that you build with them. The problem, is that it is hard to find people we can trust, who are willing and able, to do things for us.
@@ -37,8 +37,6 @@ How can you find that person? How can they demonstrate to you that they have tho
 
 Even more so, for this desirable person, how do they know they should spend time, energy, and resources on you? They probably get a LOT of requests for what they offer. It would be nice if they could profit from each of those requests, wouldn't it?
 
-See [[the solution.]]
---------------------
 so many people, the good working relationships they have with people are only through a job. And all of the positive energy they have is used creating something they do not own, and get no residual benefit from. We want to abstract out that working relationship, so it can exist and be creative in other contexts.
 
 ## The Solution
@@ -50,8 +48,6 @@ When Bob and Carol look at Alice's profile, they can see that Alice has indicate
 
 Our app is dynamic, and allows Alice to specify any attribute about herself that she likes. Bob and Carol can search on any attribute they like, perhaps searching for people who have reached a certain age, or went to a certain school. Or maybe the prospect attended a certain event. The more people describe about themselves in this way, the better matches other people have in finding them. These attributes are all private, and Alice must explicitly expose them when she decides it is beneficial for her; therefore maintaining her privacy.
 
----
 To help, we have events where people can meet and exchange approvals, and we introduce an economic aspect, in that if you want someone to approve you, you have to pay them. This helps ensure the approvals you get are ones you as a person value, because you're not going to be having just anyone approve, because it gets expensive to get irrelevant approvals.
----
 
 We will use cryptoeconomics, which can be described as using economic incentives to get individual people to behave in ways that are beneficial for the network overall.
