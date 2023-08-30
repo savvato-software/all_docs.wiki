@@ -1,0 +1,1 @@
+You scan someones phone when you want to connect with them.. for instance at an [event](./Event), you can be scanned to confirm attendance, or you can scan someone else's phone (or they yours) to connect with you.
