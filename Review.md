@@ -1,4 +1,4 @@
-When you [describe a tribe](./Selecting-A-Tribe), on your profile, or an [event](./Event), etc. using a combination of adverb, verb, preposition, and noun ([phrase](./Phrase))that has not been used before, then that combination will need to be reviewed before it can be [associated](./Association).
+When you [describe a tribe](./Selecting-A-Tribe), on your profile, or an [event](./Event), etc. using a combination of adverb, verb, preposition, and noun ([phrase](./Phrase)) that has not been used before, then that combination will need to be reviewed before it can be [associated](./Association).
 
 A real person will review it, and mark it valid or invalid. Valid, it can be [associated](./Association), and invalid, it is saved in our database, but cannot be associated.
 
