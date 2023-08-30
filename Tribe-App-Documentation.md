@@ -27,6 +27,7 @@ The following pages define specific terms used for development and in the app it
 * [requirements to be contacted](./Requirements-To-Be-Contacted)
 * [service recommendation](./Service-Recommendation)
 * [tribe](./Tribe)
+* [unique event ideas](./Unique-Event-Ideas)
 * [verifiable credential](./Verifiable-Credential)
 
 ## Concepts and Behaviors
