@@ -1,4 +1,23 @@
 Terms and definitions for the Tribe Application.
+actions
+announcement
+association
+attribute
+authorization security
+concept
+connect with people
+cosign
+cryptography
+data structure
+desirable attribute
+entrepreneurship
+event
+experience
+fee to be contacted
+gift
+grouped attributes
+ID verified tribe
+interacting with the network
 
 # actions
 
