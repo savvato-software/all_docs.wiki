@@ -14,9 +14,9 @@
 * [Documentation](./Tribe-App-Documentation)
 
 # Technical Support
-* Cypress Testing
-* Git and Github
-* MySQL
+* [Cypress Testing](./Cypress-Testing-Support)
+* [Git and Github](./Git-and-Github-Support)
+* [MySQL](./MySQL-Support)
 
 # Wiki Guide
 * [How to Use](./How-to-Use-This-Wiki)
