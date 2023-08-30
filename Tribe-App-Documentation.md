@@ -13,6 +13,7 @@ The following pages define specific terms used for development and in the app it
 * [association](./Association)
 * [attribute](./Attribute)
 * [concept](./Concept)
+* [cosign](./Cosign)
 * [cryptography](./Crypotraphy)
 * [desirable attribute](./Desirable-Attribute)
 * [event](./Event)
@@ -33,7 +34,7 @@ The following pages describe specific behaviors and user stories for the Tribe A
 * [application flow](./Application-Flow)
 * [authorization security](./Authorization-Security)
 * [connect with people](./Connect-With-People)
-* [cosign](./Cosign)
+
 * [entrepreneurship](./Entrepreneurship)
 * [interacting with the network](./Interacting-With-The-Network)
 * [membership](./Membership)
