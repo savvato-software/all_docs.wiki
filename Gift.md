@@ -1,0 +1,1 @@
+A gift is a link, a URL to a resource, that you make available to other people in the same [tribe](./Tribe) as you. For instance if you are in the "Plays Chess" tribe, you may post a link to a story about how a chess game once changed history. Or something.
