@@ -2,45 +2,45 @@
 See the Tribe App Documentation folder in the main Tribe App folder for current documentation, including design specifications, coding standards, etc.
 
 # Data Structure
-* database
+* [data structure](./Data-Structure)
 
 # Definitions
 
 ## Terms
 The following pages define specific terms used for development and in the app itself.
-* actions
-* announcement
-* attribute
-* concept
-* cryptography
-* desirable attribute
-* event
-* experience
-* fee to be contacted
-* gift
-* grouped attributes
-* ID verified tribe
-* phrase
-* ping
-* requirements to be contacted
-* service recommendation
-* tribe
-* verifiable credential
+* [actions](./Actions)
+* [announcement](./Announcement)
+* [attribute](./Attribute)
+* [concept](./Concept)
+* [cryptography](./Crypotraphy)
+* [desirable attribute](./Desirable-Attribute)
+* [event](./Event)
+* [experience](./Experience)
+* [fee to be contacted](./Fee-To-Be-Contacted)
+* [gift](./Gift)
+* [grouped attributes](./Grouped-Attributes)
+* [ID verified tribe](./ID-Verified-Tribe)
+* [phrase](./Phrase)
+* [ping](./Ping)
+* [requirements to be contacted](./Requirements-To-Be-Contacted)
+* [service recommendation](./Service-Recommendation)
+* [tribe](./Tribe)
+* [verifiable credential](./Verifiable-Credential)
 
 ## Concepts and Behaviors
 The following pages describe specific behaviors and user stories for the Tribe App software.
-* application flow
-* authorization security
-* [connect with people](./Connect-with-People)
+* [application flow](./Application-Flow)
+* [authorization security](./Authorization-Security)
+* [connect with people](./Connect-With-People)
 * [cosign](./Cosign)
-* entrepreneurship
-* [interacting with the network](./Interacting-with-the-Network)
-* membership
-* personals dating
-* ping flow
-* review
-* scanning
-* [search](./search)
-* security
-* [selecting a tribe](./Selecting-a-Tribe)
-* standardized work
+* [entrepreneurship](./Entrepreneurship)
+* [interacting with the network](./Interacting-With-The-Network)
+* [membership](./Membership)
+* [personals dating](./Personals-Dating)
+* [ping flow](./Ping-Flow)
+* [review](./Flow)
+* [scanning](./Scanning)
+* [search](./Search)
+* [security](./Security)
+* [selecting a tribe](./Selecting-A-Tribe)
+* [standardized work](./Standardized-Work)
