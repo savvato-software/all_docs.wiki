@@ -1,6 +1,6 @@
 # Savvato
 * [Overview](./Home)
-* [How to Get Involved](./How-to-get-Involved-with-Savvato)
+* [How to Get Involved](./How-To-Get-Involved-With-Savvato)
 
 # Skills Matrix
 (coming soon)
@@ -15,9 +15,9 @@
 
 # Technical Support
 * [Cypress Testing](./Cypress-Testing-Support)
-* [Git and Github](./Git-and-Github-Support)
+* [Git and Github](./Git-And-Github-Support)
 * [MySQL](./MySQL-Support)
 
 # Wiki Guide
-* [How to Use](./How-to-Use-This-Wiki)
-* [How to Contribute](./How-to-Contribute-to-This-Wiki)
+* [How to Use](./How-To-Use-This-Wiki)
+* [How to Contribute](./How-To-Contribute-To-This-Wiki)
