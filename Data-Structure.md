@@ -1,4 +1,4 @@
-Database —
+# Database
 
 User table... a user is associated with a tribe.. tribe has id, verb, concept columns. There is a signatures table.. it has id, userId, topicId, 
 
