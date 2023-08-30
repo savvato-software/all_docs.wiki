@@ -11,7 +11,7 @@
 # Mock Job - Tribe App
 * [Overview](./Tribe-App-Overview)
 * [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md)
-* [App Developer Documentation](./Tribe-App-Documentation)
+* [Documentation](./Tribe-App-Documentation)
 
 # Technical Support
 * Cypress Testing
