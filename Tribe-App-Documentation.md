@@ -36,7 +36,6 @@ The following pages describe specific behaviors and user stories for the Tribe A
 * [application flow](./Application-Flow)
 * [authorization security](./Authorization-Security)
 * [connect with people](./Connect-With-People)
-
 * [entrepreneurship](./Entrepreneurship)
 * [interacting with the network](./Interacting-With-The-Network)
 * [membership](./Membership)
