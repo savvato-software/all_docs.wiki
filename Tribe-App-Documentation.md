@@ -29,6 +29,7 @@ The following pages define specific terms used for development and in the app it
 * [review](./Review)
 * [service recommendation](./Service-Recommendation)
 * [special signer](./Special-Signer)
+* [standardized work](./Standardized-Work)
 * [tribe](./Tribe)
 * [unique event ideas](./Unique-Event-Ideas)
 * [verifiable credential](./Verifiable-Credential)
@@ -47,4 +48,3 @@ The following pages describe specific behaviors and user stories for the Tribe A
 * [search](./Search)
 * [security](./Security)
 * [selecting a tribe](./Selecting-A-Tribe)
-* [standardized work](./Standardized-Work)
