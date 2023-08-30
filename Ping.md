@@ -1,0 +1,1 @@
+A ping is basically a query to the network. You are sending your [tribal memberships](./Tribal-Memberships), etc, and getting back things people have [announced](./Announcement) which match.
