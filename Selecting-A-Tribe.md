@@ -53,7 +53,6 @@ In the app, you would select one value from each list to form the attribute. If 
     <td></td>
     <td>Purple Rain</td>
   </tr>
-  
 </table>
 
 Say you chose, 'competitively', 'eat', 'in', 'Chinese restaurants', and since it's from scratch, that had never been used, so it would have to go up for [review](./Review). A real person would review it, make sure it makes logical sense, and if so, it would become active on your profile. The next time someone chose those words, in that order, it would be allowed, and no review would be necessary.
