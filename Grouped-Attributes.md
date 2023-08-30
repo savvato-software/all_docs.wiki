@@ -19,4 +19,4 @@ If you want to add or remove an attribute from the list, you must create a new l
 
 
 To Think About:
-Perhaps they can be superseded, and users directed to newer versions? Or deprecated, so no new [requirements to be contacted](./Requirements-to-be-contacted)s can use them?
+Perhaps they can be superseded, and users directed to newer versions? Or deprecated, so no new [requirements to be contacted](./Requirements-to-be-contacted) can use them?
