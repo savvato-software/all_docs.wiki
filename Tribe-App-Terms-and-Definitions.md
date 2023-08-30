@@ -24,7 +24,7 @@ If you assign an [attribute](#attribute) to yourself, this is the weakest form o
 
 When you attend an [event](./event.md), you get an association with the tribal activities that happened there. So you are technically part of that tribe, but weakly associated. Your association becomes stronger if you attend a lot of events where a certain tribal activity happens.
 
-The  more people who [cosign](./cosign.md) a given [attribute](./Definitions-and-Features#attribute) of yours, the stronger your association relative to other people and the amount of cosigns they have.
+The  more people who [cosign](./cosign.md) a given [attribute](#attribute) of yours, the stronger your association relative to other people and the amount of cosigns they have.
 
 The strength of your association with a tribe determines results you get back from [pings](./ping.md), for instance. It also affects what is reasonable for the [fee-to-be-contacted](./fee-to-be-contacted.md) that you can set for a given tribe.
 
