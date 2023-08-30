@@ -26,6 +26,7 @@ The following pages define specific terms used for development and in the app it
 * [ping](./Ping)
 * [requirements to be contacted](./Requirements-To-Be-Contacted)
 * [service recommendation](./Service-Recommendation)
+* [special signer](./Special-Signer)
 * [tribe](./Tribe)
 * [unique event ideas](./Unique-Event-Ideas)
 * [verifiable credential](./Verifiable-Credential)
