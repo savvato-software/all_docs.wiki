@@ -6,5 +6,4 @@ The attributes that Alice lists can, but not must (they should), have a requirem
 
 The person Alice is listing to sign off on a requirement, lets call them Dave, has an opportunity to make some money, depending on the nature of what he is cosigning on. And such requirements are the essence of an idea about [standardizing work](./Standardized-Work), defining things necessary to be done before a specialist you find through this app can jump in and be effective.
 
---
 See [fee-to-be-contacted](./Fee-To-Be-Contacted).
