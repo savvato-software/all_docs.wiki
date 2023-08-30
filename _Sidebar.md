@@ -2,11 +2,6 @@
 * Overview
 * How to Get Involved
 
-# Skills Matrix
-
-# Mock Interview
-(coming soon)
-
 # Mock Job - Tribe App
 * Overview
 * Getting Started
