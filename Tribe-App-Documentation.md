@@ -30,6 +30,7 @@ The following pages define specific terms used for development and in the app it
 * [service recommendation](./Service-Recommendation)
 * [special signer](./Special-Signer)
 * [standardized work](./Standardized-Work)
+* [tribal membership](./Tribal-Membership)
 * [tribe](./Tribe)
 * [unique event ideas](./Unique-Event-Ideas)
 * [verifiable credential](./Verifiable-Credential)
