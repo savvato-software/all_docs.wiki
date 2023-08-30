@@ -31,7 +31,7 @@ Alice approves.
 To be nice, she sends Bob another immediate transaction for 10 sats, cancelling the first.
 Bob gets 10 sats.
 
-## Connect with a new person
+## Connect With A New Person
 
 You both have your phones, the app open. One person shows their QR code, the other scans it. Each confirm they meant to do that, and now y'all are connected.
 
