@@ -3,7 +3,7 @@ An at-will, learn-on-the-"job" software development project, that you can use to
 
 We aim to make you a believer, too. When you join, you tell us how much time you have available. Your assigned tasks will be appropriate to your level as a developer, all with the intention of making you stronger.
 
-This group is sponsored by Savvato Software. We write the software that supports Savvato. Our first product will be a social network which makes it easier for people to connect with the people they wish they knew.
+This group is sponsored by [Savvato Software](./Home). We write the software that supports Savvato. Our first product will be a social network which makes it easier for people to connect with the people they wish they knew.
 
 Imagine Billy detailed Alice's car. Using the app, Alice could co-sign Billy, indicating to everyone that she agrees that Billy is good at doing car detailing. Further, imagine Alice has created some impressive custom seat covers for her car. Billy could co-sign Alice, indicating that she does professional-level sewing. The more people they each get to co-sign attributes about them, the more confidence others can have about them when they seek out people with these attributes.
 
