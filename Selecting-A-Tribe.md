@@ -4,8 +4,7 @@ So a [tribe](./Tribe) is described by a phrase: an optional adverb, a verb, an o
 
 In the app, you would select one value from each list to form the attribute. If that combination had not been used before, or if you enter a new value for one of the lists, then that attribute would need to be [manually approved by us](./Review) before it became active on your profile.
 
-adverbs			verbs			preposition		nouns
-----			----			----			----
+**adverbs**			**verbs**			**preposition**		**nouns**
 competitively		eat			in 			Chinese restaurants
 severely		read			at 			chess
 deeply			play			by 			books by John Grisham
