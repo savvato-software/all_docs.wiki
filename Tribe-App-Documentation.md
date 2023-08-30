@@ -10,6 +10,7 @@ See the Tribe App Documentation folder in the main Tribe App folder for current 
 The following pages define specific terms used for development and in the app itself.
 * [actions](./Actions)
 * [announcement](./Announcement)
+* [association](./Association)
 * [attribute](./Attribute)
 * [concept](./Concept)
 * [cryptography](./Crypotraphy)
