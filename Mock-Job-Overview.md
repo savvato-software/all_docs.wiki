@@ -21,7 +21,7 @@ OUR GOAL is to make it easier for you to get the real world job, by having alrea
 
 All programmers, of all skill levels, who wish to become better programmers, are welcome.
 
-# Tribe App Description
+# Tribe App Overview
 Instead of paying to use the service, you get paid for being part of the service. You get paid for forwarding requests to your connections. They of course can set a [[fee-to-be-contacted|fee to be contacted]]. So forwarding requests could become expensive, depending on what the target audience is demanding. The benefit is that you have a higher degree of confidence, these people are interested in what you're selling.
 
 ## The Problem
