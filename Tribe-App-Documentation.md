@@ -19,6 +19,7 @@ The following pages define specific terms used for development and in the app it
 * [event](./Event)
 * [experience](./Experience)
 * [fee to be contacted](./Fee-To-Be-Contacted)
+* [for sale](./For-Sale)
 * [gift](./Gift)
 * [grouped attributes](./Grouped-Attributes)
 * [ID verified tribe](./ID-Verified-Tribe)
