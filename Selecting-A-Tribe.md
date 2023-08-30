@@ -14,15 +14,12 @@ In the app, you would select one value from each list to form the attribute. If 
     <th>Noun</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
+    <td>word</td>
+    <td>word</td>
+    <td>word</td>
+    <td>word</td>
   </tr>
-  <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
-  </tr>
+  
 </table>`
 In the order of adverb, verb, preposition, noun
 competitively eat in Chinese restaurants
