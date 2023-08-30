@@ -12,5 +12,7 @@ Tribes are how people contact you. You can set a fee to be invited to [announcem
 
 
 See [Gifts](./Gift)
+
 See [Reviews](./Review)
+
 See [Selecting a tribe](./Selecting-A-Tribe)
