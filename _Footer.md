@@ -1,4 +1,4 @@
-<table rules=none>
+<table border="0px">
   <tr>
     <th>Company</th>
     <th>Contact</th>
