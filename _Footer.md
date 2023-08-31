@@ -18,7 +18,7 @@
 
 **Wiki Guide** &emsp; [How to Use](./How-To-Use-This-Wiki) &emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)
 
-## Footer Menu option 3: (Manual spacing not working well)
+## Footer Menu option 3: (Manual spacing not working)
 **Savvato** &emsp;&emsp; **Skills Matrix** &emsp;&emsp; **Mock Interview** &emsp;&emsp; **Mock Job** &emsp;&emsp; **Tech Support** &emsp;&emsp; **Wiki Guide** <br>
 [Overview](./Home) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Overview](./Mock-Job-Overview) &emsp;&emsp; [Cypress Testing](./Cypress-Testing-Support) &emsp;&emsp; [How to Use](./How-To-Use-This-Wiki)<br>
 [How To Get Involved](./How-To-Get-Involved-With-Savvato) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) &emsp;&emsp; [Git and Github](./Git-And-Github-Support) &emsp;&emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)<br>
