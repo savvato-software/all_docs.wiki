@@ -7,7 +7,7 @@ Then to go a little deeper, two ways. First you can post your query as an [annou
 # How we think this search will work.
 You are person A.
 
-You go to a connection of yours, person B, and say, hey I have 50 sats reward to find this person. This large reward is meant to cover [fee-to-be-contacteds](./Fees-To-Be-Contacted) as the query is sent from Person B, to C, to D, etc. Perhaps 5 sats of this 50 will cover Person B's fee-to-be-contacted. As part of your query, you send a [tribal membership](./Tribal-Membership) describing yourself in case a match is found. They will need this to decide if they want to respond.
+You go to a connection of yours, person B, and say, hey I have 50 sats reward to find this person. This large reward is meant to cover [fee to be contacted](./Fee-To-Be-Contacted) as the query is sent from Person B, to C, to D, etc. Perhaps 5 sats of this 50 will cover Person B's fee-to-be-contacted. As part of your query, you send a [tribal membership](./Tribal-Membership) describing yourself in case a match is found. They will need this to decide if they want to respond.
 
 If 5 sats and the reward is worth it to person B, they can send the requests, and somehow verify they were sent, use this verification to take the 5 sats.
 
