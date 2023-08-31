@@ -1,3 +1,4 @@
+### Footer Menu option 1:
 **Savvato** &emsp; [Overview](./Home) &emsp; [How To Get Involved](./How-To-Get-Involved-With-Savvato)
 
 **Skills Matrix** &emsp;
@@ -10,13 +11,16 @@
 
 **Wiki Guide** &emsp; [How to Use](./How-To-Use-This-Wiki) &emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)
 
-**Savvato** &emsp;&emsp; **Skills Matrix** &emsp;&emsp; **Mock Interview** &emsp;&emsp; **Mock Job** &emsp;&emsp; **Tech Support** &emsp;&emsp; **Wiki Guide** <br>
-[Overview](./Home) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Overview](./Mock-Job-Overview) &emsp;&emsp; [Cypress Testing](./Cypress-Testing-Support) &emsp;&emsp; [How to Use](./How-To-Use-This-Wiki)<br>
-[How To Get Involved](./How-To-Get-Involved-With-Savvato) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) &emsp;&emsp; [Git and Github](./Git-And-Github-Support) &emsp;&emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)<br>
-&emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Documentation](./Tribe-App-Documentation) &emsp;&emsp; [MySQL](./MySQL-Support) &emsp;&emsp;
-
+### Footer Menu option 2:
 | Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
 | --- | --- | --- | --- | --- | --- |
 | [Overview](./Home) |  |  | [Overview](./Mock-Job-Overview) | [Cypress Testing](./Cypress-Testing-Support) | [How to Use](./How-To-Use-This-Wiki) |
 | [How To Get Involved](./How-To-Get-Involved-With-Savvato) |  |  | [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) | [Git and Github](./Git-And-Github-Support) | [How to Contribute](./How-To-Contribute-To-This-Wiki) |
 |  |  |  | [Documentation](./Tribe-App-Documentation) | [MySQL](./MySQL-Support) |  |
+
+### Footer Menu option 3:
+Manual spacing not working well.
+**Savvato** &emsp;&emsp; **Skills Matrix** &emsp;&emsp; **Mock Interview** &emsp;&emsp; **Mock Job** &emsp;&emsp; **Tech Support** &emsp;&emsp; **Wiki Guide** <br>
+[Overview](./Home) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Overview](./Mock-Job-Overview) &emsp;&emsp; [Cypress Testing](./Cypress-Testing-Support) &emsp;&emsp; [How to Use](./How-To-Use-This-Wiki)<br>
+[How To Get Involved](./How-To-Get-Involved-With-Savvato) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) &emsp;&emsp; [Git and Github](./Git-And-Github-Support) &emsp;&emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)<br>
+&emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Documentation](./Tribe-App-Documentation) &emsp;&emsp; [MySQL](./MySQL-Support) &emsp;&emsp;
