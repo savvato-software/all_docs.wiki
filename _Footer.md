@@ -1,6 +1,18 @@
+**Savvato** &emsp; [Overview](./Home) &emsp; [How To Get Involved](./How-To-Get-Involved-With-Savvato)
+
+**Skills Matrix** &emsp;
+
+**Mock Interview** &emsp;
+
+**Mock Job** &emsp; [Overview](./Mock-Job-Overview) &emsp; [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) &emsp; [Documentation](./Tribe-App-Documentation)
+
+**Tech Support** &emsp; [Cypress Testing](./Cypress-Testing-Support) &emsp; [Git and Github](./Git-And-Github-Support) &emsp; [MySQL](./MySQL-Support)
+
+**Wiki Guide** &emsp; [How to Use](./How-To-Use-This-Wiki) &emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)
+
 **Savvato** &emsp;&emsp; **Skills Matrix** &emsp;&emsp; **Mock Interview** &emsp;&emsp; **Mock Job** &emsp;&emsp; **Tech Support** &emsp;&emsp; **Wiki Guide** <br>
 [Overview](./Home) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Overview](./Mock-Job-Overview) &emsp;&emsp; [Cypress Testing](./Cypress-Testing-Support) &emsp;&emsp; [How to Use](./How-To-Use-This-Wiki)<br>
-[How To Get Involved](./HOw-To-Get-Involved-With-Savvato) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) &emsp;&emsp; [Git and Github](./Git-And-Github-Support) &emsp;&emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)<br>
+[How To Get Involved](./How-To-Get-Involved-With-Savvato) &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) &emsp;&emsp; [Git and Github](./Git-And-Github-Support) &emsp;&emsp; [How to Contribute](./How-To-Contribute-To-This-Wiki)<br>
 &emsp;&emsp;   &emsp;&emsp;   &emsp;&emsp; [Documentation](./Tribe-App-Documentation) &emsp;&emsp; [MySQL](./MySQL-Support) &emsp;&emsp;
 
 | Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
