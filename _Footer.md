@@ -1,6 +1,13 @@
-<div>
-Savvato
-</div>
+<div style="display: table;">
+		<div style="display: table-row;">
+			<div style="display: table-cell;">Name:</div>
+			<div style="display: table-cell;">test1</div>
+		</div>
+		<div style="display: table-row;">
+			<div style="display: table-cell;">Address:</div>
+			<div style="display: table-cell;">test2</div>
+		</div>
+	</div>
 
 ## Footer Menu option 1: (Table - can't remove borders)
 | Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
