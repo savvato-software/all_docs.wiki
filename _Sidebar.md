@@ -14,6 +14,7 @@
 * [Documentation](./Tribe-App-Documentation)
 
 # Technical Support
+* [Angular](./Angular-Support)
 * [Cypress Testing](./Cypress-Testing-Support)
 * [Git and Github](./Git-And-Github-Support)
 * [MySQL](./MySQL-Support)
