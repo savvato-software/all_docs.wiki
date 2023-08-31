@@ -4,7 +4,7 @@
 | [Overview](./Home) | [Overview](./Skills-Matrix-Overview) | [Overview](./Mock-Interview-Overview) | [Overview](./Mock-Job-Overview) | [Angular](./Angular-Support) | [About](./About-This-Wiki) |
 | [How To Get Involved](./How-To-Get-Involved-With-Savvato) |  |  | [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) | [Cypress Testing](./Cypress-Testing-Support) | |
 |  |  |  | [Documentation](./Tribe-App-Documentation) | [Git and Github](./Git-And-Github-Support) |  |
-|  |  |  | [Documentation](./Tribe-App-Documentation) | [MySQL](./MySQL-Support) |  |
+|  |  |  |  | [MySQL](./MySQL-Support) |  |
 
 
 ## Footer Menu option 2: (horizontal orientation may be confusing)
