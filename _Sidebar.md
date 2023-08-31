@@ -3,10 +3,10 @@
 * [How to Get Involved](./How-To-Get-Involved-With-Savvato)
 
 # Skills Matrix
-(coming soon)
+* [Overview](./Skills-Matrix-Overview)
 
 # Mock Interview
-(coming soon)
+* [Overview](./Mock-Interview-Overview)
 
 # Mock Job - Tribe App
 * [Overview](./Mock-Job-Overview)
