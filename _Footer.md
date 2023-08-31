@@ -5,6 +5,6 @@
 
 | Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
 | --- | --- | --- | --- | --- | --- |
-| [Overview](./Home) |  |  | [Overview](./Mock-Job-Overview) | [Cypress Testing](./Cypress-Testing-Support) | [How to Use](./How-To-Use-This-Wiki) |
+| * [Overview](./Home) *[How To Get Involved](./How-To-Get-Involved-With-Savvato) |  |  | [Overview](./Mock-Job-Overview) | [Cypress Testing](./Cypress-Testing-Support) | [How to Use](./How-To-Use-This-Wiki) |
 | [How To Get Involved](./HOw-To-Get-Involved-With-Savvato) |  |  | [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) | [Git and Github](./Git-And-Github-Support) | [How to Contribute](./How-To-Contribute-To-This-Wiki) |
 |  |  |  | [Documentation](./Tribe-App-Documentation) | [MySQL](./MySQL-Support) |  |
