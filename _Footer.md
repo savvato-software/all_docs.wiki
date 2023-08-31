@@ -5,6 +5,31 @@
       <a href="./Home">Overview</a><br>
       <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a>
     </td>
+    <td>
+      Skills Matrix <br>
+      <a href="./Skills-Matrix-Overview">Overview</a><br>
+    </td>
+    <td>
+      Mock Interview <br>
+      <a href="./Mocke-Interview-Overview">Overview</a><br>
+    </td>
+    <td>
+      Mock Job <br>
+      <a href="./Mock-Job-Overview">Overview</a><br>
+      <a href="https://github.com/savvato-software/all_docs/blob/main/getting_started.md">Getting Started</a><br>
+      <a href="./Tribe-App-Documentation">Documentation</a>
+    </td>
+    <td>
+      Tech Support <br>
+      <a href="./Angular-Support">Angular</a><br>
+      <a href="./Cypress-Testing-Support">Cypress Testing</a><br>
+      <a href="./Git-And-Github-Support">Git and Github</a><br>
+      <a href="./MySQL-Support">MySQL</a>
+    </td>
+    <td>
+      Wiki Guide <br>
+      <a href="./About-This-Wiki">About</a>
+    </td>
  </tr>
 </table>
 
@@ -16,7 +41,7 @@
   </div>
   <div>
     <a href="./Mock-Job-Overview">Mock Job - Tribe App</a>
-    <a href="https://github.com/savvato-software/all_docs/blob/main/getting_started.md">Getting Started</a>
+    <a href="https://github.com/savvato-software/all_docs/blob/main/getting_started.md">Getting Started</a> <br>
     <a href="./Tribe-App-Documentation">Documentation</a>
   </div>
   <div>
