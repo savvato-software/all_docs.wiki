@@ -1,4 +1,4 @@
-We create the document that represents an [attribute](./Attribute)/[verified credential](./Verified-Credential). So the hash of the document created will be deterministic. 
+We create the document that represents an [attribute](./Attribute) / [verified credential](./Verifiable-Credential). So the hash of the document created will be deterministic. 
 
 "If there was a document like this, and if it was signed by this key, this would be the hash." 
 
