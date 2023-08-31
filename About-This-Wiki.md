@@ -19,7 +19,7 @@ Please visit multiple pages to see how our documents are formatted, and follow t
 * Consult with the moderator (consider creating a ticket in Jira for any extensive or new documentation)
 * Find similar content and mimic the design (be sure to add links to any other pages or documents you name)
 * Contact the moderator for final approval of your document
-* Add links for your document in our navigation (either sidebar and header or in a document that lists all related articles, such as the [Tribe App Documentation](./Tribe-App-Documentation))
+* Add links for your document in our navigation. Generally, main topics go in the sidebar and footer, and sub topics get linked on a page, such as the [Tribe App Documentation](./Tribe-App-Documentation) page. 
 * Scan through related topic documents and link to your new page
 
 Please be mindful that Github has limited options for organizing and formatting data. For instance, we cannot use sub pages or auto-generated menus. Most things are formatted manually and require us to keep them updated and easy to read.
