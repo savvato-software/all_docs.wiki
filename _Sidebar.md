@@ -21,5 +21,3 @@
 # Wiki Guide
 * [How to Use](./How-To-Use-This-Wiki)
 * [How to Contribute](./How-To-Contribute-To-This-Wiki)
-
-(all_docs) = all_docs document link
