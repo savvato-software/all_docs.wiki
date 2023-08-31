@@ -37,7 +37,10 @@
     </td>
     <td>
       Wiki Guide <br>
-      <a href="./About-This-Wiki">About</a>
+      <a href="./About-This-Wiki">About</a><br>
+      <br>
+      <br>
+      <br>
     </td>
  </tr>
 </table>
