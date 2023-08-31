@@ -1,1 +1,1 @@
-TODO: Explain what this wiki is and how to use it
+This wiki serves as a documentation portal for Savvato product, such as the Skills Matrix and the Mock Job Tribe application. Use the side bar and footer navigation to find articles. Some links take you to documents in the all_docs Github repository.
