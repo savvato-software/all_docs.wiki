@@ -19,5 +19,5 @@ Please visit multiple pages to see how our documents are formatted, and follow t
 * Consult with the moderator (consider creating a ticket in Jira for any extensive or new documentation)
 * Find similar content and mimic the design (be sure to add links to any other pages or documents you name)
 * Contact the moderator for final approval of your document
-* Add Links for your document in our navigation (either sidebar and header or in a document that lists all related articles, such as the Tribe App Documentation document)
+* Add links for your document in our navigation (either sidebar and header or in a document that lists all related articles, such as the [Tribe App Documentation](./Tribe-App-Documentation))
 * Scan through related topic documents and link to your new page
