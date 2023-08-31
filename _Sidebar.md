@@ -10,7 +10,7 @@
 
 # Mock Job - Tribe App
 * [Overview](./Mock-Job-Overview)
-* [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md)&#10697;
+* [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) &#128279
 * [Documentation](./Tribe-App-Documentation)
 
 # Technical Support
