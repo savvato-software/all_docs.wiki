@@ -1,5 +1,5 @@
 ## Footer Menu option 1: (Table - can't remove borders)
-| Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
+| :Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
 | --- | --- | --- | --- | --- | --- |
 | [Overview](./Home) | [Overview](./Skills-Matrix-Overview) | [Overview](./Mock-Interview-Overview) | [Overview](./Mock-Job-Overview) | [Cypress Testing](./Cypress-Testing-Support) | [How to Use](./How-To-Use-This-Wiki) |
 | [How To Get Involved](./How-To-Get-Involved-With-Savvato) |  |  | [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) | [Git and Github](./Git-And-Github-Support) | [How to Contribute](./How-To-Contribute-To-This-Wiki) |
