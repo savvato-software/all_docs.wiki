@@ -3,21 +3,30 @@
     <td>
       Savvato <br>
       <a href="./Home">Overview</a><br>
-      <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a>
+      <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a><br>
+      <br>
+      <br>
     </td>
     <td>
       Skills Matrix <br>
       <a href="./Skills-Matrix-Overview">Overview</a><br>
+      <br>
+      <br>
+      <br>
     </td>
     <td>
       Mock Interview <br>
       <a href="./Mocke-Interview-Overview">Overview</a><br>
+      <br>
+      <br>
+      <br>
     </td>
     <td>
       Mock Job <br>
       <a href="./Mock-Job-Overview">Overview</a><br>
       <a href="https://github.com/savvato-software/all_docs/blob/main/getting_started.md">Getting Started</a><br>
-      <a href="./Tribe-App-Documentation">Documentation</a>
+      <a href="./Tribe-App-Documentation">Documentation</a><br>
+      <br>
     </td>
     <td>
       Tech Support <br>
