@@ -1,8 +1,13 @@
+<table>
+  <tr>
+    <td>
+      Savvato <br>
+      <a href="./Home">Overview</a><br>
+      <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a>
+    </td>
+ </tr>
+</table>
 
-  <div>
-    <a href="./Home">Savvato</a>
-    <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a>
-  </div>
   <div>
     <a href="./Skills-Matrix-Overview">Skills Matrix</a>
   </div>
