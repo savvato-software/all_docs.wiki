@@ -7,8 +7,16 @@ How Can I Contribute?
 To contribute to the all_docs repository, you need to create a pull request for that repo.
 
 To contribute to the wiki, you need to request editing access from the moderator. You can do this in one of our [meetings](./Home). Once you have access, please refer to the following articles for some how-tos on github-specific wiki editing:
-* [Writing on Github](https://docs.github.com/en/get-started/writing-on-github) (list of links)
+* [Writing on Github](https://docs.github.com/en/get-started/writing-on-github)
 * [Quickstart for writing on Github](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 * [Basic writing and syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [Documenting your project with wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 * [Editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
+
+What Are Our Design Standards?
+Please visit multiple pages to see how our documents are formatted, and follow those same designs. Follow this checklist for writing your article:
+* Consult with the moderator (consider creating a ticket in Jira for any extensive or new documentation)
+* Find similar content and mimic the design (be sure to add links to any other pages or documents you name)
+* Contact the moderator for final approval of your document
+* Add Links for your document in our navigation (either sidebar and header or in a document that lists all related articles, such as the Tribe App Documentation document)
+* Scan through related topic documents and link to your new page
