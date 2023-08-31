@@ -14,58 +14,6 @@ In the app, you would select one value from each list to form the attribute. If 
 |               | abhor   |              | karaoke               |
 |               | enjoy   |              | Purple Rain           |
 
-
-<table>
-  <tr>
-    <th>Adverb</th>
-    <th>Verb</th>
-    <th>Preposition</th>
-    <th>Noun</th>
-  </tr>
-  <tr>
-    <td>competitively</td>
-    <td>eat</td>
-    <td>in</td>
-    <td>Chinese restaurants</td>
-  </tr>
-<tr>
-    <td>severely</td>
-    <td>read</td>
-    <td>at</td>
-    <td>chess</td>
-  </tr>
-<tr>
-    <td>deeply</td>
-    <td>play</td>
-    <td>by</td>
-    <td>books by John Grisham</td>
-  </tr>
-<tr>
-    <td>thoughtfully</td>
-    <td>sing</td>
-    <td>on</td>
-    <td>jazz standards</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>dislike</td>
-    <td>to</td>
-    <td>Mexican food</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>abhor</td>
-    <td></td>
-    <td>karaoke</td>
-  </tr>
-<tr>
-    <td></td>
-    <td>enjoy</td>
-    <td></td>
-    <td>Purple Rain</td>
-  </tr>
-</table>
-
 Say you chose, 'competitively', 'eat', 'in', 'Chinese restaurants', and since it's from scratch, that had never been used, so it would have to go up for [review](./Review). A real person would review it, make sure it makes logical sense, and if so, it would become active on your profile. The next time someone chose those words, in that order, it would be allowed, and no review would be necessary.
 
 If you chose 'deeply', 'sing', 'on', 'Chinese restaurants', that would not make sense, not pass review. We would store that combination as well, and the next time someone chose it, even though it is not a valid string, it would appear in our database as an invalid combination, and not be allowed on your profile.
