@@ -1,6 +1,6 @@
 This wiki serves as a documentation portal for Savvato product, such as the Skills Matrix and the Tribe application (Mock Job). 
 
-FAQs# 
+# Wiki FAQs
 ## Where Do I Find Information?
 Use the side bar and footer navigation to find articles. Please note that some links take you back to documents in the all_docs Github repository.
 
