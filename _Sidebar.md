@@ -20,4 +20,3 @@
 
 # Wiki Guide
 * [How to Use](./About-This-Wiki)
-* [How to Contribute](./How-To-Contribute-To-This-Wiki)
