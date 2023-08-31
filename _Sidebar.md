@@ -19,4 +19,4 @@
 * [MySQL](./MySQL-Support)
 
 # Wiki Guide
-* [How to Use](./About-This-Wiki)
+* [About](./About-This-Wiki)
