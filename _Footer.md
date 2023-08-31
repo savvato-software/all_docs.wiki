@@ -1,9 +1,9 @@
 
-  <div style="flex: 1; padding: 10px;">
+  <div style="float:left; padding: 10px;">
     <a href="./Home">Savvato</a>
     <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a>
   </div>
-  <div style="flex: 1; padding: 10px;">
+  <div style="float:right; padding: 10px;">
     <a href="./Skills-Matrix-Overview">Skills Matrix</a>
   </div>
   <div style="flex: 1; padding: 10px;">
