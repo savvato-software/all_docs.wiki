@@ -1,28 +1,26 @@
-<div class="r">
-  <div class="c">
-    Savvato <br>
-    <a href="./Home">Overview</a>
+<div style="display: flex;">
+  <div style="flex: 1; padding: 10px;">
+    <a href="./Home">Savvato</a>
     <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a>
   </div>
-  <div class="c">
-    Skills Matrix <br>
-    <a href="./Skills-Matrix-Overview">Overview</a>
+  <div style="flex: 1; padding: 10px;">
+    <a href="./Skills-Matrix-Overview">Skills Matrix</a>
   </div>
-  <div class="c">
+  <div style="flex: 1; padding: 10px;">
     <a href="./Mock-Interview-Overview">Mock Interview</a>
   </div>
-  <div class="c">
+  <div style="flex: 1; padding: 10px;">
     <a href="./Mock-Job-Overview">Mock Job - Tribe App</a>
     <a href="https://github.com/savvato-software/all_docs/blob/main/getting_started.md">Getting Started</a>
     <a href="./Tribe-App-Documentation">Documentation</a>
   </div>
-  <div class="c">
+  <div style="flex: 1; padding: 10px;">
     <a href="./Angular-Support">Technical Support - Angular</a>
     <a href="./Cypress-Testing-Support">Cypress Testing</a>
     <a href="./Git-And-Github-Support">Git and Github</a>
     <a href="./MySQL-Support">MySQL</a>
   </div>
-  <div class="c">
+  <div style="flex: 1; padding: 10px;">
     <a href="./About-This-Wiki">Wiki Guide - About</a>
   </div>
 </div>
