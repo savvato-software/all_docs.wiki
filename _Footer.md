@@ -1,7 +1,8 @@
 <div class="r">
   <div class="c">
-    <a href="./Home">Savvato</a>
-    <a href="./How-To-Get-Involved-With-Savvato">How To Get Involved</a>
+    <p>Savvato</p>
+    <p>[Overview](./Home)</p>
+    <p>[How To Get Involved](./How-To-Get-Involved-With-Savvato)</p>
   </div>
   <div class="c">
     <a href="./Skills-Matrix-Overview">Skills Matrix</a>
