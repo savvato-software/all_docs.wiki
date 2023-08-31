@@ -1,17 +1,18 @@
-<table border="0px">
-  <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
-  </tr>
-  <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
-  </tr>
-  <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
-  </tr>
-</table>
+<style>
+table {
+    border-collapse: collapse;
+}
+table, th, td {
+   border: 1px solid black;
+}
+blockquote {
+    border-left: solid blue;
+    padding-left: 10px;
+}
+</style>
+
+| Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
+| --- | --- | --- | --- | --- | --- |
+| [Overview](./Home) | --- | --- | [Overview](./Mock-Job-Overview) | [Cypress Testing](./Cypress-Testing-Support) | [How to Use](./How-To-Use-This-Wiki) |
+| [How To Get Involved](./HOw-To-Get-Involved-With-Savvato) | --- | --- | [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) | [Git and Github](./Git-And-Github-Support) | [How to Contribute](./How-To-Contribute-To-This-Wiki) |
+| --- | --- | --- | [Documentation](./Tribe-App-Documentation) | [MySQL](./MySQL-Support) | --- |
