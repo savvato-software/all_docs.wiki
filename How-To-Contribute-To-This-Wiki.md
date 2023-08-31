@@ -1,1 +1,0 @@
-TODO: explain how to contribute to all_docs and wiki
