@@ -1,9 +1,11 @@
 ## Footer Menu option 1: (Table - can't remove borders)
 | Savvato | Skills Matrix | Mock Interview | Mock Job - Tribe App | Technical Support | Wiki Guide |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Overview](./Home) | [Overview](./Skills-Matrix-Overview) | [Overview](./Mock-Interview-Overview) | [Overview](./Mock-Job-Overview) | [Cypress Testing](./Cypress-Testing-Support) | [About](./About-This-Wiki) |
-| [How To Get Involved](./How-To-Get-Involved-With-Savvato) |  |  | [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) | [Git and Github](./Git-And-Github-Support) | |
+| [Overview](./Home) | [Overview](./Skills-Matrix-Overview) | [Overview](./Mock-Interview-Overview) | [Overview](./Mock-Job-Overview) | [Angular](./Angular-Support) | [About](./About-This-Wiki) |
+| [How To Get Involved](./How-To-Get-Involved-With-Savvato) |  |  | [Getting Started](https://github.com/savvato-software/all_docs/blob/main/getting_started.md) | [Cypress Testing](./Cypress-Testing-Support) | |
+|  |  |  | [Documentation](./Tribe-App-Documentation) | [Git and Github](./Git-And-Github-Support) |  |
 |  |  |  | [Documentation](./Tribe-App-Documentation) | [MySQL](./MySQL-Support) |  |
+
 
 ## Footer Menu option 2: (horizontal orientation may be confusing)
 **Savvato** &emsp; [Overview](./Home) &emsp; [How To Get Involved](./How-To-Get-Involved-With-Savvato) <br>
