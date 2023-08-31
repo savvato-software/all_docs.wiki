@@ -19,5 +19,5 @@
 * [MySQL](./MySQL-Support)
 
 # Wiki Guide
-* [How to Use](./How-To-Use-This-Wiki)
+* [How to Use](./About-This-Wiki)
 * [How to Contribute](./How-To-Contribute-To-This-Wiki)
