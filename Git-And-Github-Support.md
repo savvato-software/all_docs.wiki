@@ -4,6 +4,17 @@ TODO: links to document folder in all_docs
 
 TODO: links to helpful guides online (limit these, as they may change)
 
+# Git Workflow
+Our Git structure has several branches. The Develop branch is the default branch. Our tickets are all based off feature branches. For example, in the Tribe App project, if you are working on a ticket related to attributes, you will start from the feature/attributes-page branch. Your ticket will have a number. The naming convention is: [project abbreviation]-[ticket number]. Example TRIB-102. 
+
+Steps to start your work:
+* Before starting, update your local by syncing your fork and pulling all the changes to your local
+* Switch to the relevant feature branch on your local
+* Create a new branch for your work with the above naming convention: `git checkout -b TRIB-102`
+* Do your work on this branch
+* Push your changes to your fork (origin)
+* On your fork on Github, submit a pull request (see below)
+
 # How to pick up an issue ticket
 Issues are Github's version of a ticket. You can find them directly on the repository under "issues", or you can view all issues in a project by going to the project view. 
 * To pick up a ticket, you click on the issue and where it says "assign to self" in the right column, click and assign to yourself.
