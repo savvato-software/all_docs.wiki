@@ -8,7 +8,7 @@ Our Git structure has several branches. For example, here are some of the branch
 * `develop`
 * `feature/attributes-page`
 * `feature/notifications-page`
-* `feature/connection`
+* `feature/connect-page`
 
 The develop branch is the default branch. Our tickets are all based off feature branches. For example, in the Tribe App project, if you are working on a ticket related to attributes, you will checkout the feature/attributes-page branch. From there, you will checkout a new branch and name it according to the following naming convention: [project abbreviation]-[ticket number]. 
 
