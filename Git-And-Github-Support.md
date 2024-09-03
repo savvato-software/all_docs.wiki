@@ -1,6 +1,7 @@
 We use Git and GitHub for version control. This page talks about our workflow and how we use GitHub. For detailed instructions about using Git and GitHub, here are some helpful links for learning more:
 * [Get Started with GitHub](https://docs.github.com/en/get-started)
 * [Forking a Repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo?tool=webui)
+  * A few notes for our projects: Use SSH for your fork. You can use HTTPS for the upstream. Also, do NOT select the option to only Copy the DEFAULT branch only. You want all the feature branches in addition to the default develop branch.
 
 # Git Workflow
 Our Git structure has several branches. For example, here are some of the branches on the Tribe App project:
@@ -9,10 +10,11 @@ Our Git structure has several branches. For example, here are some of the branch
 * `feature/notifications-page`
 * `feature/connection`
 
-The Develop branch is the default branch. Our tickets are all based off feature branches. For example, in the Tribe App project, if you are working on a ticket related to attributes, you will checkout the feature/attributes-page branch. From there, you will checkout a new branch and name it according to the following naming convention: [project abbreviation]-[ticket number]. 
+The develop branch is the default branch. Our tickets are all based off feature branches. For example, in the Tribe App project, if you are working on a ticket related to attributes, you will checkout the feature/attributes-page branch. From there, you will checkout a new branch and name it according to the following naming convention: [project abbreviation]-[ticket number]. 
+
 Example: TRIB-102. 
 
-Steps to start your work:
+# Steps to start your work:
 * Before starting, update your local git by syncing your fork on github and pulling all those changes to your local. This ensures you are starting with the latest version of our code. You will need to do this for each branch.
 * Switch to the relevant feature branch on your local
 * Checkout a new branch for your work with the above naming convention: `git checkout -b TRIB-102`
