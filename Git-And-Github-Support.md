@@ -1,6 +1,6 @@
 We use Git and GitHub for version control. This page talks about our workflow and how we use GitHub. For detailed instructions about using Git and GitHub, here are some helpful links for learning more:
-[Get Started with GitHub](https://docs.github.com/en/get-started)
-[Forking a Repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo?tool=webui)
+* [Get Started with GitHub](https://docs.github.com/en/get-started)
+* [Forking a Repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo?tool=webui)
 
 # Git Workflow
 Our Git structure has several branches. For example, here are some of the branches on the Tribe App project:
