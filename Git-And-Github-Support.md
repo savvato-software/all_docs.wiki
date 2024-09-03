@@ -55,7 +55,7 @@ A pull request is how you submit your code to the project. A reviewer will be no
 * Enter a description that further explains you work. Summarize what you did. List any problems. List anything noteworthy. 
 * When ready, select the "Create pull request" button. 
 
-![image](https://github.com/user-attachments/assets/b50d54ad-e966-4bc3-b76d-20cf5443a764)
+![image](https://github.com/user-attachments/assets/cf9bc675-1561-42a5-b7e5-eed7de5958c1)
 
 * Immediately add a comment with a link to the issue ticket you were working on.
 * In your issue ticket, update the status (right column under project) to "In Q/A"
