@@ -1,23 +1,27 @@
-TODO: explain that we use git and git hub
-
-TODO: links to document folder in all_docs
-
-TODO: links to helpful guides online (limit these, as they may change)
+We use Git and GitHub for version control. This page talks about our workflow and how we use GitHub. For detailed instructions about using Git and GitHub, here are some helpful links for learning more:
+[Get Started with GitHub](https://docs.github.com/en/get-started)
+[Forking a Repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo?tool=webui)
 
 # Git Workflow
-Our Git structure has several branches. The Develop branch is the default branch. Our tickets are all based off feature branches. For example, in the Tribe App project, if you are working on a ticket related to attributes, you will start from the feature/attributes-page branch. Your ticket will have a number. The naming convention is: [project abbreviation]-[ticket number]. Example TRIB-102. 
+Our Git structure has several branches. For example, here are some of the branches on the Tribe App project:
+  `develop
+  feature/attributes-page
+  feature/notifications-page
+  feature/connection`
+The Develop branch is the default branch. Our tickets are all based off feature branches. For example, in the Tribe App project, if you are working on a ticket related to attributes, you will checkout the feature/attributes-page branch. From there, you will checkout a new branch and name it according to the following naming convention: [project abbreviation]-[ticket number]. 
+Example: TRIB-102. 
 
 Steps to start your work:
-* Before starting, update your local by syncing your fork and pulling all the changes to your local
+* Before starting, update your local git by syncing your fork on github and pulling all those changes to your local. This ensures you are starting with the latest version of our code. You will need to do this for each branch.
 * Switch to the relevant feature branch on your local
-* Create a new branch for your work with the above naming convention: `git checkout -b TRIB-102`
+* Checkout a new branch for your work with the above naming convention: `git checkout -b TRIB-102`
 * Do your work on this branch
-* Push your changes to your fork (origin)
+* Push your changes to your fork on github (origin)
 * On your fork on Github, submit a pull request (see below)
 
 # How to pick up an issue ticket
-Issues are Github's version of a ticket. You can find them directly on the repository under "issues", or you can view all issues in a project by going to the project view. 
-* To pick up a ticket, you click on the issue and where it says "assign to self" in the right column, click and assign to yourself.
+Issues are Github's version of a ticket. You can find them directly on the repository under "issues", or you can view all issues in a project by going to the [project view](https://github.com/orgs/savvato-software/projects).
+* To pick up a ticket, you click on the issue. Click and assign yourself where it says "assign to self" in the right column.
 * Select "in progress" for the status under project in the right column.
 
 If an issue does not exist for what you are working on, you can create one.
@@ -35,7 +39,7 @@ It is good practice to keep your reviewer, other developers and your future self
 * Github should recognize you made changes and put a "Compare & pull request" button at the top of your screen. If you do not see this, first check that you did push your changes from your local to github. Then select "Contribute" and select "open pull request".
 * **Important:** Check the base branch to make sure it is correct. By default, it will be "Develop", but if you branched off a feature branch, change it to that feature branch.
 * Enter a title that begins with TRIB-###, where ### is your issue ticket number. The rest of the title should briefly state the main goal of the ticket. 
-  Example: _TRIB-257: adds create user endpoint to UserAPIController_
+  Example: `TRIB-257: adds create user endpoint to UserAPIController`
 * Enter a description that further explains you work. Summarize what you did. List any problems. List anything noteworthy. 
 * When ready, select the "Create pull request" button.
 * Immediately add a comment with a link to the issue ticket you were working on.
