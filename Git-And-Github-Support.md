@@ -20,8 +20,7 @@ To contribute to the project, you will be working on "issues" (GitHub's version 
 ## Pick up an Issue
 * To pick up a ticket, you click on the issue. Click and assign yourself where it says "assign to self" in the right column. Admins can also assign you a ticket.
 * Select "in progress" for the status under project in the right column.
-
-![image](https://github.com/user-attachments/assets/19d98513-3298-4118-83ce-7013297e50a0)
+![image](https://github.com/user-attachments/assets/8d897709-046e-41cf-ae24-38be96cfcb01)
 
 If an issue does not exist for what you are working on, you can create one.
 * Go to "issues" on the repository.
