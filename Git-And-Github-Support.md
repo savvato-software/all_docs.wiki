@@ -43,7 +43,7 @@ If an issue does not exist for what you are working on, you can create one.
 A pull request is how you submit your code to the project. A reviewer will be notified of your request and will either request changes or merge your code into the project. It is good practice to keep your reviewer, other developers and your future self in mind when submitting commit messages and pull requests. Explain what your ticket accomplishes (changes, fixes, etc.). Explain any issues or noteworthy code. Make your comments meaningful for the next person that needs to understand them.
 * After you have pushed from your local to Github, go to your Github branch that you wish to submit
 * Github should recognize you made changes and put a "Compare & pull request" button at the top of your screen. If you do not see this, first check that you did push your changes from your local to github. Then select "Contribute" and select "open pull request". 
-![image](https://github.com/user-attachments/assets/7fe823f9-c5df-4b12-9bcc-ab5033f84a43)
+![image](https://github.com/user-attachments/assets/6c370724-fca1-41f7-81d0-600e87beaaa9)
 * **Important:** Check the base branch to make sure it is correct. By default, it will be "Develop", but if you branched off a feature branch, change it to that feature branch.
 * Enter a title that begins with TRIB-###, where ### is your issue ticket number. The rest of the title should briefly state the main goal of the ticket. 
   Example: `TRIB-102: updates create attribute endpoint`
