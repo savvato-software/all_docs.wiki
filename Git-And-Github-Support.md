@@ -32,7 +32,8 @@ If an issue does not exist for what you are working on, you can create one.
 
 ## Steps to start your work:
 * Before starting, update your local git by syncing your fork on GitHub and pulling all those changes to your local. This ensures you are starting with the latest version of our code. You will need to do this for each branch.
-* Checkout the relevant feature branch on your local
+![image](https://github.com/user-attachments/assets/92c3a6b0-0508-4e9a-b0ff-c087e2548b80)
+* Checkout the relevant feature branch on your local. Example: `checkout feature/attributes-page`
 * From that branch, checkout a new branch for your work with the above naming convention: `git checkout -b TRIB-102`
 * Do your work on this branch. (Tip: commit early and commit often. If you commit small changes often, you will have good documentation notes for yourself and other developers, you'll have small commits that you can more easily undo if needed, and you won't lose your all your work if something happens to your environment)
 * Push your changes to your fork on GitHub (origin). You can do this often as well. 
