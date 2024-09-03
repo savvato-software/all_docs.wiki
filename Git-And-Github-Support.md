@@ -4,10 +4,10 @@ We use Git and GitHub for version control. This page talks about our workflow an
 
 # Git Workflow
 Our Git structure has several branches. For example, here are some of the branches on the Tribe App project:
-  `develop
-  feature/attributes-page
-  feature/notifications-page
-  feature/connection`
+* `develop`
+* `feature/attributes-page`
+* `feature/notifications-page`
+* `feature/connection`
 The Develop branch is the default branch. Our tickets are all based off feature branches. For example, in the Tribe App project, if you are working on a ticket related to attributes, you will checkout the feature/attributes-page branch. From there, you will checkout a new branch and name it according to the following naming convention: [project abbreviation]-[ticket number]. 
 Example: TRIB-102. 
 
