@@ -33,7 +33,7 @@ If an issue does not exist for what you are working on, you can create one.
 * Once the issue is created, Select the appropriate project in the right column and set the status appropriately.
 
 # How to submit a pull request
-It is good practice to keep your reviewer, other developers and your future self in mind when submitting commit messages and pull requests. Explain what your ticket accomplishes (changes, fixes, etc.). Explain any issues or noteworthy code. Make your comments meaningful for the next person that needs to understand them.
+A pull request is how you submit your code to the project. A reviewer will be notified of your request and will either request changes or merge your code into the project. It is good practice to keep your reviewer, other developers and your future self in mind when submitting commit messages and pull requests. Explain what your ticket accomplishes (changes, fixes, etc.). Explain any issues or noteworthy code. Make your comments meaningful for the next person that needs to understand them.
 ## Submit the pull request
 * After you have pushed from your local to Github, go to your Github branch that you wish to submit
 * Github should recognize you made changes and put a "Compare & pull request" button at the top of your screen. If you do not see this, first check that you did push your changes from your local to github. Then select "Contribute" and select "open pull request".
@@ -50,3 +50,4 @@ It is good practice to keep your reviewer, other developers and your future self
 * An admin will link your pull request to the issue ticket. You will then see it on your issue ticket when viewing issues or the project view.
 * A reviewer will go over you code. They will either request changes in the comments or merge your pull request into the base branch you selected above.
 * If you need to address any change requests, you simply push your changes to your Github and they will automatically be added to your pull request.
+* Once your pull request has been accepted and merged into the project, you can delete your ticket branch.
