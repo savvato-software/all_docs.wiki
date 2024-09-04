@@ -2,6 +2,7 @@ We use Git and GitHub for version control. This page talks about our workflow an
 * [Get Started with GitHub](https://docs.github.com/en/get-started)
 * [Forking a Repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo?tool=webui)
   * A few notes for our projects: Use SSH for your fork. You can use HTTPS for the upstream. Also, do NOT select the option to only Copy the DEFAULT branch only. You want all the feature branches in addition to the default develop branch.
+* [Changing a commit message](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message)
 
 # Our Git Setup
 Our Git structure has several branches. For example, here are some of the branches on the Tribe App project:
