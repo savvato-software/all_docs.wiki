@@ -6,4 +6,4 @@ When you attend an [event](./Event), you get an association with the tribal acti
 
 The more people who [cosign](./Cosign) a given attribute of yours, the stronger your association relative to other people and the amount of cosigns they have.
 
-The strength of your association with a tribe determines results you get back from [pings](./Ping), for instance. It also affects what is reasonable for the [fee to be contacted)(./fee-to-be-contacted) that you can set for a given tribe.
+The strength of your association with a tribe determines results you get back from [pings](./Ping), for instance. It also affects what is reasonable for the [fee to be contacted](./fee-to-be-contacted) that you can set for a given tribe.
