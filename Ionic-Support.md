@@ -1,3 +1,4 @@
-Ionic documentation (link needed)
+Here are some links for Ionic.
 
-[Savvato Ionic Schematics](https://github.com/savvato-software/savvato-ionic-schematics)
+* [Ionic Documentation](https://ionicframework.com/docs)
+* [Our Savvato Ionic Schematics](https://github.com/savvato-software/savvato-ionic-schematics)
